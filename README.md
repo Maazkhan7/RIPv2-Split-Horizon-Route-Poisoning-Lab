@@ -23,6 +23,8 @@ This lab builds on a 3-router RIPv2 topology to demonstrate **how a distance-vec
 
 ## 🗺️ Network Topology
 
+![Network topology](images/topology.png)
+
 ```
                     10.1.1.0/24              20.1.1.0/24
    [PC-PT]        S0/0/0        S0/0/0   S0/0/1        S0/0/1        [PC-PT]
@@ -204,6 +206,30 @@ R    20.1.1.0/24 [120/1] via 10.1.1.2, Serial0/0/0
 - Cisco Packet Tracer
 - Cisco IOS (RIPv2)
 - `debug ip rip`, `show ip route`, `show ip protocols`
+
+---
+
+## 📸 Screenshots
+
+**R1 IP route**
+
+![R1 IP route](images/01-r1-ip-route.png)
+
+**R1 IP route**
+
+![R1 IP route](images/02-r1-ip-route.png)
+
+**R3 IP protocols**
+
+![R3 IP protocols](images/03-r3-ip-protocols.png)
+
+**R1 IP route**
+
+![R1 IP route](images/04-r1-ip-route.png)
+
+**R1 IP route**
+
+![R1 IP route](images/05-r1-ip-route.png)
 
 ---
 
